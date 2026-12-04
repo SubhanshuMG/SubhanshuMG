@@ -288,7 +288,7 @@
 
 > 📦 1.6 MB Used in GitHub's Storage 
  > 
-> 🏆 4,070 Contributions in the Year 2026
+> 🏆 4,069 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -323,41 +323,41 @@ Sunday                   2465 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    5 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   33.76 % 
-Markdown                 3 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
-Python                   3 hrs 27 mins       █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
-HTML                     1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
-Bash                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
+Other                    5 hrs 34 mins       █████████░░░░░░░░░░░░░░░░   35.48 % 
+Markdown                 3 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
+Python                   2 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
+HTML                     2 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+Bash                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 21 mins      █████████████████████████   99.04 % 
-VS Code                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+Claude Code              15 hrs 38 mins      █████████████████████████   99.56 % 
+VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
 
 💻 Operating System: 
-Mac                      17 hrs 32 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 24 mins (99.26%)
+⏱ AI Coding Time: 15 hrs 40 mins (99.81%)
 
-✍️ 21,004 lines written by AI, 1 lines written by hand (100.0% AI-written)
+✍️ 9,480 lines written by AI, 1 lines written by hand (99.99% AI-written)
 
-🔤 20,425,649 Input Tokens, 4,357,929 Output Tokens
+🔤 16,735,659 Input Tokens, 3,371,694 Output Tokens
 
-💵 $228.01 Estimated AI Cost This Week
+💵 $112.42 Estimated AI Cost This Week
 
-🧠 458 AI Sessions, 575 AI Prompts
+🧠 341 AI Sessions, 464 AI Prompts
 
-Opus                     18,321 lines        █████████████████████████   100.00 % 
+Opus                     6,398 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 23,322 characters per prompt
+🤖 AI-Driven — 99.99% of written lines came from AI
+📚 Verbose Prompter — average 20,394 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -373,7 +373,7 @@ TypeScript               6 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 18:13:44 UTC
+ Last Updated on 04/12/2026 13:33:36 UTC
 <!--END_SECTION:waka-->
 </details>
 
