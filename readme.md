@@ -323,41 +323,40 @@ Sunday                   10150 commits       █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    9 hrs 28 mins       ███████████████░░░░░░░░░░   61.86 % 
-Markdown                 2 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
-Python                   2 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
-HTML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
-Text                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Python                   2 hrs 20 mins       █████████░░░░░░░░░░░░░░░░   34.83 % 
+Other                    2 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   31.91 % 
+Markdown                 1 hr 29 mins        ██████░░░░░░░░░░░░░░░░░░░   22.09 % 
+HTML                     17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
+JSON                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
 
 🔥 Editors: 
-Claude Code              15 hrs 17 mins      █████████████████████████   99.86 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Claude Code              6 hrs 43 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      15 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      6 hrs 43 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 17 mins (99.86%)
+⏱ AI Coding Time: 6 hrs 43 mins (100.0%)
 
-✍️ 13,614 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 11,918 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 13,738,163 Input Tokens, 2,115,998 Output Tokens
+🔤 6,774,197 Input Tokens, 1,386,350 Output Tokens
 
-💵 $187.66 Estimated AI Cost This Week
+💵 $122.99 Estimated AI Cost This Week
 
-🧠 433 AI Sessions, 500 AI Prompts
+🧠 15 AI Sessions, 50 AI Prompts
 
-Opus                     11,359 lines        █████████████████████░░░░   83.40 % 
-Sonnet                   2,261 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
+Opus                     9,663 lines         ████████████████████░░░░░   81.04 % 
+Sonnet                   2,261 lines         █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 27,406 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📚 Verbose Prompter — average 6,467 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -374,7 +373,7 @@ TypeScript               6 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 02/01/2027 15:30:35 UTC
+ Last Updated on 02/01/2027 20:52:34 UTC
 <!--END_SECTION:waka-->
 </details>
 
